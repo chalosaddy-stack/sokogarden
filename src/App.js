@@ -24,7 +24,7 @@ function App() {
           <Route path='/mpesa' element={<MpesaPayment/>} />
           {/* get products is the default component */}
           <Route path='/' element={<GetProducts/>} />
-          <Route path='/addproducts' element={<AddProducts/>} />
+          <Route path='/addproduct' element={<AddProducts/>} />
         </Routes>
       </div>
     </BrowserRouter>
